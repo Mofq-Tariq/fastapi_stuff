@@ -1,0 +1,6 @@
+run in terminal : py -3 -m venv <name>-> go with py -3 -m venv venv
+go to Vc code and change python interpeter by entering the path of the venv folder that appeard to .\venv\Scripts\python.exe
+at last open terminal and type venv\Scripts\activate.bat
+and it will look something like this 
+(venv) PS C:\Users\mofqt\OneDrive\Desktop\month1\FASTAPI> 
+if the (venv) did not appear you are doing something wrong
